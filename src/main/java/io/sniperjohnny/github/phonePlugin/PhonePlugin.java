@@ -1,11 +1,13 @@
 package io.sniperjohnny.github.phonePlugin;
 
+import org.bukkit.NamespacedKey;
 import org.bukkit.plugin.java.JavaPlugin;
 
 public final class PhonePlugin extends JavaPlugin {
-
+    private static PhonePlugin instance;
     @Override
     public void onEnable() {
+        instance = this;
         // Plugin startup logic
     }
 
@@ -13,4 +15,10 @@ public final class PhonePlugin extends JavaPlugin {
     public void onDisable() {
         // Plugin shutdown logic
     }
+    public static PhonePlugin getInstance(){
+        return instance;
+    }
+    public static NamespacedKey getPhoneItemKey() {
+        return new NamespacedKey(PhonePlugin.getInstance(), "is_phone");
+       }
 }
