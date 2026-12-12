@@ -21,5 +21,5 @@ public final class PhonePlugin extends JavaPlugin {
     }
     public static NamespacedKey getPhoneItemKey() {
         return new NamespacedKey(PhonePlugin.getInstance(), "is_phone");
-    }
+       }
 }
