@@ -1,0 +1,6 @@
+name: PhonePlugin
+version: '${version}'
+
+main: io.sniperjohnny.github.phonePlugin.PhonePlugin
+api-version: '1.21.11'
+load: POSTWORLD
