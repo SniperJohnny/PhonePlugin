@@ -1,5 +1,6 @@
 package io.sniperjohnny.github.phonePlugin;
 
+import io.sniperjohnny.github.phonePlugin.listeners.PhoneOpenGuiListener;
 import org.bukkit.NamespacedKey;
 import org.bukkit.plugin.java.JavaPlugin;
 
@@ -9,6 +10,7 @@ public final class PhonePlugin extends JavaPlugin {
     public void onEnable() {
         instance = this;
         getCommand("phone").setExecutor(new PhoneCommand());
+        getServer().getPluginManager().registerEvents(new PhoneOpenGuiListener(), this);
         // Plugin startup logic
     }
 
