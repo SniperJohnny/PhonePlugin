@@ -4,3 +4,8 @@ version: '${version}'
 main: io.sniperjohnny.github.phonePlugin.PhonePlugin
 api-version: '1.21.11'
 load: POSTWORLD
+
+commands:
+  phone:
+    description: Gibt dir das Handy
+    usage: /phone
