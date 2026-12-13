@@ -10,7 +10,9 @@ import org.bukkit.inventory.EquipmentSlot;
 import org.bukkit.inventory.ItemStack;
 
 public class PhoneOpenGuiListener implements Listener {
+    @EventHandler
     public void onInteract(PlayerInteractEvent event) {
+        System.out.println("Player Interacted with smth");
         if (event.getHand() != EquipmentSlot.HAND) return;          // main hand only
         ItemStack item = event.getItem();                            // may be null
         if (item == null || item.getType() == Material.AIR) return;  // empty hand

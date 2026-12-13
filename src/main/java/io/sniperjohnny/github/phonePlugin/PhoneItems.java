@@ -10,7 +10,7 @@ import org.bukkit.persistence.PersistentDataType;
 public class PhoneItems {
 
     public static ItemStack createPhone() {
-        ItemStack item = new ItemStack(Material.GLASS);
+        ItemStack item = new ItemStack(Material.ECHO_SHARD);
         ItemMeta meta = item.getItemMeta();
         meta.getPersistentDataContainer().set(PhonePlugin.getPhoneItemKey(), PersistentDataType.BYTE, (byte) 1);
         item.setItemMeta(meta);

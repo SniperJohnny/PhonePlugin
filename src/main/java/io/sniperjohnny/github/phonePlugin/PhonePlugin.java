@@ -6,8 +6,11 @@ import org.bukkit.plugin.java.JavaPlugin;
 
 public final class PhonePlugin extends JavaPlugin {
     private static PhonePlugin instance;
+    private static NamespacedKey key;
     @Override
     public void onEnable() {
+        key = new NamespacedKey(this, "is_phone");
+
         instance = this;
         getCommand("phone").setExecutor(new PhoneCommand());
         getServer().getPluginManager().registerEvents(new PhoneOpenGuiListener(), this);
@@ -22,6 +25,6 @@ public final class PhonePlugin extends JavaPlugin {
         return instance;
     }
     public static NamespacedKey getPhoneItemKey() {
-        return new NamespacedKey(PhonePlugin.getInstance(), "is_phone");
+        return key;
        }
 }
